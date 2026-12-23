@@ -4,7 +4,7 @@
 
 The funniest excuse a smart fridge can give at 2 AM when all the snacks are gone, kept under 15 words.
 
-> 2 AM firmware update ate your snacks. Patch notes: delicious, sorry.
+> 2 AM firmware update ate your snacks. Patch notes: delicious. Sorry, no rollback.
 
 ## Run
 
