@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I moved your snacks to the cloud; sadly, you're offline."
+ENTRY = "2 AM firmware update ate your snacks. Patch notes: delicious, sorry."
 
 def main():
     os.makedirs("/output", exist_ok=True)
